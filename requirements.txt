@@ -1,0 +1,7 @@
+# Python依存パッケージをここに記入してください
+numpy
+pandas
+matplotlib
+scipy
+python-dotenv
+httpx
